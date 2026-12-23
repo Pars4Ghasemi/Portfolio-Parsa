@@ -12,6 +12,7 @@ export const en = {
     intro:
       "M.Sc. Computer Science student at TU Berlin, focusing on machine learning, deep learning, NLP and computer vision. Before Berlin: applied ML research at the University of Guilan and several years of product and frontend work on education software. Currently a working student in digital operations; open to working-student roles in AI and software.",
     cta: "See projects",
+    portraitAlt: "Portrait of Parsa Ghasemi Dogaheh, smiling, in a dark coat beneath an autumn oak tree",
     contact: "Get in touch",
   },
   links: { heading: "Links", github: "GitHub", linkedin: "LinkedIn", email: "Email" },
