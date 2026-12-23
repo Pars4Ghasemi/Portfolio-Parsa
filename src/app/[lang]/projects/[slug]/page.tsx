@@ -40,7 +40,7 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/project
           description: project.summary,
           inLanguage: lang,
           url: absoluteUrl(`/${lang}/projects/${slug}/`),
-          author: { "@type": "Person", name: site.fullName },
+          author: { "@type": "Person", name: site.name },
           keywords: project.stack.join(", "),
           ...(project.repo ? { codeRepository: project.repo } : {}),
         }}

@@ -2,7 +2,7 @@ import type { Dictionary } from "./en";
 
 export const de: Dictionary = {
   meta: {
-    title: "Parsa Ghasemi Dogaheh — AI & Software Engineer",
+    title: "Parsa Ghasemi — AI & Software Engineer",
     description:
       "Portfolio von Parsa Ghasemi, AI/ML Engineer und Informatik-Masterstudent an der TU Berlin.",
   },
@@ -14,7 +14,7 @@ export const de: Dictionary = {
     intro:
       "Masterstudent der Informatik an der TU Berlin mit Schwerpunkt Machine Learning, Deep Learning, NLP und Computer Vision. Zuvor: angewandte ML-Forschung an der University of Guilan und mehrere Jahre Produkt- und Frontend-Entwicklung für Bildungssoftware. Aktuell Werkstudent im Bereich Digital Operations; offen für Werkstudentenstellen in KI und Softwareentwicklung.",
     cta: "Projekte ansehen",
-    portraitAlt: "Porträt von Parsa Ghasemi Dogaheh, lächelnd, in dunklem Mantel unter einer herbstlichen Eiche",
+    portraitAlt: "Porträt von Parsa Ghasemi, lächelnd, in dunklem Mantel unter einer herbstlichen Eiche",
     contact: "Kontakt aufnehmen",
   },
   links: { heading: "Links", github: "GitHub", linkedin: "LinkedIn", email: "E-Mail" },

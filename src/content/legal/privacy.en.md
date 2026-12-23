@@ -9,7 +9,7 @@ This website is a personal portfolio. It sets no cookies, uses no analytics or t
 
 ## Controller
 
-Parsa Ghasemi Dogaheh  
+Parsa Ghasemi  
 **[STREET AND NUMBER, POSTAL CODE — TO BE COMPLETED]**  
 Berlin, Germany  
 Email: parsaghasemy222@gmail.com

@@ -10,14 +10,21 @@ const ext =
 
 export function Hero({ lang, t }: { lang: Locale; t: Dictionary }) {
   return (
-    <section id="about" aria-labelledby="about-h" className="mx-auto grid max-w-5xl gap-12 px-6 pb-16 pt-14 md:grid-cols-[1fr_17rem] md:items-start md:gap-14 md:pb-24 md:pt-24">
+    <section id="about" aria-labelledby="about-h" className="mx-auto grid max-w-5xl gap-12 px-6 pb-16 pt-14 md:grid-cols-[20rem_1fr] md:items-start md:gap-12 lg:grid-cols-[24rem_1fr] lg:gap-16 md:pb-24 md:pt-24">
+      <Image
+        src={portrait}
+        alt={t.hero.portraitAlt}
+        priority
+        sizes="(min-width: 1024px) 384px, (min-width: 768px) 320px, 90vw"
+        className="aspect-[4/5] w-full max-w-sm object-cover md:mt-2 md:max-w-none"
+      />
       <div>
       <p className="font-mono text-xs uppercase tracking-[0.14em] text-accent">
         {cv.title[lang]} · {site.location.split(",")[0]}
       </p>
       <h1
         id="about-h"
-        className="mt-6 max-w-3xl font-serif text-4xl font-medium leading-[1.1] tracking-tight text-balance sm:text-5xl md:text-6xl"
+        className="mt-6 max-w-3xl font-serif text-4xl font-medium leading-[1.1] tracking-tight text-balance sm:text-5xl lg:text-6xl"
       >
         {t.hero.headline}
       </h1>
@@ -40,13 +47,7 @@ export function Hero({ lang, t }: { lang: Locale; t: Dictionary }) {
         </li>
       </ul>
       </div>
-      <Image
-        src={portrait}
-        alt={t.hero.portraitAlt}
-        priority
-        sizes="(min-width: 768px) 272px, 70vw"
-        className="order-first aspect-[4/5] w-56 object-cover md:order-none md:mt-2 md:w-full"
-      />
+
     </section>
   );
 }

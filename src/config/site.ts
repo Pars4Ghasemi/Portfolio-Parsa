@@ -4,8 +4,7 @@
  * Phone number is deliberately NOT published on the site.
  */
 export const site = {
-  name: "Parsa Ghasemi Dogaheh",
-  fullName: "Parsa Ghasemi Dogaheh",
+  name: "Parsa Ghasemi",
   /** Production URL for canonical links, sitemap, Open Graph. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://pars4ghasemi.github.io",
   /** GitHub Pages project sites live under /<repo>; empty locally/custom domain. */

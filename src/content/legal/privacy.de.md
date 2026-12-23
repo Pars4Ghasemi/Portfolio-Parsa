@@ -9,7 +9,7 @@ Diese Website ist ein persönliches Portfolio. Sie setzt keine Cookies, nutzt ke
 
 ## Verantwortlicher
 
-Parsa Ghasemi Dogaheh  
+Parsa Ghasemi  
 **[STRASSE UND HAUSNUMMER, PLZ — NOCH ZU ERGÄNZEN]**  
 Berlin, Deutschland  
 E-Mail: parsaghasemy222@gmail.com

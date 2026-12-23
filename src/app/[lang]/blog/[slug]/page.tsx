@@ -50,7 +50,7 @@ export default async function PostPage({ params }: PageProps<"/[lang]/blog/[slug
           datePublished: post.date,
           inLanguage: lang,
           mainEntityOfPage: absoluteUrl(`/${lang}/blog/${slug}/`),
-          author: { "@type": "Person", name: site.fullName },
+          author: { "@type": "Person", name: site.name },
           ...(post.tags.length ? { keywords: post.tags.join(", ") } : {}),
         }}
       />

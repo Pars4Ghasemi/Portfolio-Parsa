@@ -7,7 +7,7 @@ Angaben gemäß § 5 DDG.
 
 ## Anbieter
 
-Parsa Ghasemi Dogaheh  
+Parsa Ghasemi  
 **[STRASSE UND HAUSNUMMER, PLZ — NOCH ZU ERGÄNZEN]**  
 Berlin, Deutschland
 
@@ -17,7 +17,7 @@ E-Mail: parsaghasemy222@gmail.com
 
 ## Verantwortlich für den Inhalt
 
-Verantwortlich für redaktionelle Inhalte nach § 18 Abs. 2 MStV: Parsa Ghasemi Dogaheh, Anschrift wie oben.
+Verantwortlich für redaktionelle Inhalte nach § 18 Abs. 2 MStV: Parsa Ghasemi, Anschrift wie oben.
 
 ## Haftung für Links
 

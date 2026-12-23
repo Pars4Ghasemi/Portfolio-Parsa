@@ -1,4 +1,4 @@
-# Portfolio — Parsa Ghasemi Dogaheh
+# Portfolio — Parsa Ghasemi
 
 Bilingual (English / German) personal portfolio: summary and links, projects, CV and a blog.
 

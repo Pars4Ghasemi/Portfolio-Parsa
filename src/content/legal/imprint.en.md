@@ -7,7 +7,7 @@ Information pursuant to § 5 DDG (German Digital Services Act).
 
 ## Provider
 
-Parsa Ghasemi Dogaheh  
+Parsa Ghasemi  
 **[STREET AND NUMBER, POSTAL CODE — TO BE COMPLETED]**  
 Berlin, Germany
 
@@ -17,7 +17,7 @@ Email: parsaghasemy222@gmail.com
 
 ## Responsible for content
 
-Responsible for editorial content pursuant to § 18 (2) MStV: Parsa Ghasemi Dogaheh, address as above.
+Responsible for editorial content pursuant to § 18 (2) MStV: Parsa Ghasemi, address as above.
 
 ## Liability for links
 
