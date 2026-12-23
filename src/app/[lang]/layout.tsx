@@ -37,7 +37,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         <SkipLink label={t.nav.skip} />
         <Header lang={lang} t={t} />
         <main id="main">{children}</main>
-        <Footer t={t} />
+        <Footer t={t} lang={lang} />
       </body>
     </html>
   );

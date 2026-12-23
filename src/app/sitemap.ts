@@ -10,6 +10,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/",
     "/projects/",
     "/blog/",
+    "/imprint/",
+    "/privacy/",
     ...getProjectSlugs().map((s) => `/projects/${s}/`),
     ...getPostSlugs().map((s) => `/blog/${s}/`),
   ];
