@@ -42,8 +42,8 @@ export interface Language {
 /** Source: Parsa_Ghasemi_Dogaheh_CV.pdf. Do not add claims that aren't in it. */
 export const cv = {
   title: {
-    en: "AI & Software Engineer",
-    de: "AI- & Software-Engineer",
+    en: "Applied AI Engineer",
+    de: "Applied AI Engineer",
   } satisfies L10n,
   tagline: "Product Development · AI · Data · Prototyping",
 
@@ -110,8 +110,8 @@ export const cv = {
     },
     {
       id: "classity",
-      role: { en: "Software Engineer, EdTech Platform", de: "Software Engineer, EdTech-Plattform" },
-      org: "Classity – Online Learning Platform",
+      role: { en: "Software Engineer", de: "Software Engineer" },
+      org: "National Organization for Development of Exceptional Talents (NODET)",
       place: { en: "Iran", de: "Iran" },
       start: "2020-06",
       end: "2023-09",

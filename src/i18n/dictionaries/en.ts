@@ -1,13 +1,13 @@
 export const en = {
   meta: {
-    title: "Parsa Ghasemi — AI & Software Engineer",
+    title: "Parsa Ghasemi — Applied AI Engineer",
     description:
-      "Portfolio of Parsa Ghasemi, AI and software engineer and computer science master's student at TU Berlin.",
+      "Portfolio of Parsa Ghasemi, applied AI engineer and computer science master's student at TU Berlin.",
   },
   nav: { summary: "About", projects: "Projects", cv: "CV", blog: "Blog", primary: "Main", menu: "Menu", skip: "Skip to content" },
   lang: { label: "Language", en: "English", de: "Deutsch" },
   hero: {
-    eyebrow: "AI & Software Engineer · Berlin",
+    eyebrow: "Applied AI Engineer · Berlin",
     headline: "Machine learning from the math up, engineered into things people use.",
     intro:
       "I am an M.Sc. Computer Science student at TU Berlin working on machine learning, deep learning, NLP and computer vision. I care about why a model works: the linear algebra behind it, the probabilistic assumptions in its loss, and how its optimiser behaves. Then I build it properly, with baselines, clean data splits, tests and a demo you can try.",

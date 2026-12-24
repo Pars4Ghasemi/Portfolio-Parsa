@@ -2,14 +2,14 @@ import type { Dictionary } from "./en";
 
 export const de: Dictionary = {
   meta: {
-    title: "Parsa Ghasemi — AI & Software Engineer",
+    title: "Parsa Ghasemi — Applied AI Engineer",
     description:
-      "Portfolio von Parsa Ghasemi, AI/ML Engineer und Informatik-Masterstudent an der TU Berlin.",
+      "Portfolio von Parsa Ghasemi, Applied AI Engineer und Informatik-Masterstudent an der TU Berlin.",
   },
   nav: { summary: "Über mich", projects: "Projekte", cv: "Lebenslauf", blog: "Blog", primary: "Hauptnavigation", menu: "Menü", skip: "Zum Inhalt springen" },
   lang: { label: "Sprache", en: "English", de: "Deutsch" },
   hero: {
-    eyebrow: "AI- & Software-Engineer · Berlin",
+    eyebrow: "Applied AI Engineer · Berlin",
     headline: "Machine Learning von der Mathematik aus, als Software, die genutzt wird.",
     intro:
       "Ich studiere Informatik im Master an der TU Berlin mit Schwerpunkt Machine Learning, Deep Learning, NLP und Computer Vision. Mich interessiert, warum ein Modell funktioniert: die lineare Algebra dahinter, die Wahrscheinlichkeitsannahmen in der Loss-Funktion und das Verhalten des Optimierers. Danach baue ich es sauber, mit Baselines, getrennten Datensplits, Tests und einer Demo zum Ausprobieren.",
