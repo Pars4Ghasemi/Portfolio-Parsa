@@ -1,10 +1,10 @@
 import type { ReactNode } from "react";
 
-/** Common frame for list/detail pages: editorial column, generous whitespace. */
+/** Common frame for list/detail pages. The root layout already provides <main>. */
 export function PageShell({ children }: { children: ReactNode }) {
-  return <main id="content" className="mx-auto w-full max-w-3xl px-5 py-16 sm:px-8 sm:py-24">{children}</main>;
+  return <div className="mx-auto w-full max-w-4xl px-5 py-10 sm:px-6">{children}</div>;
 }
 
 export function PageHeading({ children }: { children: ReactNode }) {
-  return <h1 className="font-serif text-5xl leading-[1.05] tracking-tight sm:text-6xl">{children}</h1>;
+  return <h1 className="font-display text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">{children}</h1>;
 }

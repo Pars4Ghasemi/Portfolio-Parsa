@@ -23,16 +23,16 @@ interface EntryProps {
 
 function Entry({ title, org, place, start, end, startIso, endIso, bullets }: EntryProps) {
   return (
-    <li className="grid gap-x-8 gap-y-2 py-7 sm:grid-cols-[9.5rem_1fr]">
+    <li className="grid gap-x-6 gap-y-1 py-3 sm:grid-cols-[9.5rem_1fr]">
       <p className="font-mono text-xs leading-6 text-muted">
         <time dateTime={startIso}>{start}</time> – {endIso ? <time dateTime={endIso}>{end}</time> : end}
       </p>
       <div>
-        <h4 className="font-serif text-xl font-medium leading-snug tracking-tight">{title}</h4>
+        <h4 className="font-display text-lg font-semibold leading-snug tracking-tight">{title}</h4>
         <p className="mt-1 text-sm text-muted">
           {org} · {place}
         </p>
-        <ul className="mt-3 max-w-2xl list-outside list-disc space-y-1.5 pl-5 marker:text-rule">
+        <ul className="mt-2 list-outside list-disc space-y-1 pl-5 marker:text-rule">
           {bullets.map((b) => (
             <li key={b}>{b}</li>
           ))}
@@ -43,16 +43,16 @@ function Entry({ title, org, place, start, end, startIso, endIso, bullets }: Ent
 }
 
 function SubHeading({ children }: { children: string }) {
-  return <h3 className="font-serif text-3xl font-medium tracking-tight">{children}</h3>;
+  return <h3 className="font-display text-xl font-semibold tracking-tight">{children}</h3>;
 }
 
 export function CvSection({ lang, t }: { lang: Locale; t: Dictionary }) {
   return (
     <Section id="cv" heading={t.cv.heading}>
-      <div className="space-y-16">
+      <div className="space-y-8">
         <div>
           <SubHeading>{t.cv.experience}</SubHeading>
-          <ol className="mt-4 divide-y divide-rule border-y border-rule">
+          <ol className="mt-2 divide-y divide-rule border-y border-rule">
             {cv.experience.map((e) => (
               <Entry
                 key={e.id}
@@ -71,7 +71,7 @@ export function CvSection({ lang, t }: { lang: Locale; t: Dictionary }) {
 
         <div>
           <SubHeading>{t.cv.education}</SubHeading>
-          <ol className="mt-4 divide-y divide-rule border-y border-rule">
+          <ol className="mt-2 divide-y divide-rule border-y border-rule">
             {cv.education.map((e) => (
               <Entry
                 key={e.id}
@@ -90,11 +90,15 @@ export function CvSection({ lang, t }: { lang: Locale; t: Dictionary }) {
 
         <div>
           <SubHeading>{t.cv.skills}</SubHeading>
-          <dl className="mt-4 divide-y divide-rule border-y border-rule">
+          <dl className="mt-2 divide-y divide-rule border-y border-rule">
             {cv.skills.map((g) => (
-              <div key={g.id} className="grid gap-x-8 gap-y-1 py-4 sm:grid-cols-[9.5rem_1fr]">
+              <div key={g.id} className="grid gap-x-8 gap-y-1 py-3 sm:grid-cols-[9.5rem_1fr]">
                 <dt className="font-mono text-xs leading-6 text-muted">{g.label[lang]}</dt>
-                <dd>{g.items.join(", ")}</dd>
+                <dd className="flex flex-wrap gap-1.5 text-sm">
+                  {g.items.map((item) => (
+                    <span key={item} className="rounded-md border border-rule bg-surface px-2 py-0.5">{item}</span>
+                  ))}
+                </dd>
               </div>
             ))}
           </dl>
@@ -102,7 +106,7 @@ export function CvSection({ lang, t }: { lang: Locale; t: Dictionary }) {
 
         <div>
           <SubHeading>{t.cv.languages}</SubHeading>
-          <dl className="mt-4 divide-y divide-rule border-y border-rule">
+          <dl className="mt-2 divide-y divide-rule border-y border-rule">
             {cv.languages.map((l) => (
               <div key={l.id} className="grid gap-x-8 gap-y-1 py-4 sm:grid-cols-[9.5rem_1fr]">
                 <dt className="font-mono text-xs leading-6 text-muted">{l.name[lang]}</dt>

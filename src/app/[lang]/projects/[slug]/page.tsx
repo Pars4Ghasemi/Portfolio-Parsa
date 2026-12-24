@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/content/json-ld";
 import { PageHeading, PageShell } from "@/components/content/page-shell";
 import { StackList } from "@/components/content/stack-list";
+import { projectImages } from "@/components/projects/images";
+import { ProjectLinks } from "@/components/projects/ProjectLinks";
 import { Markdown } from "@/components/markdown/markdown";
 import { site } from "@/config/site";
 import { getDictionary } from "@/i18n/dictionaries";
@@ -29,6 +32,7 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/project
   const project = await getProject(lang, slug);
   if (!project) notFound();
   const t = getDictionary(lang);
+  const image = projectImages[slug];
 
   return (
     <PageShell>
@@ -49,31 +53,24 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/project
         <span aria-hidden>← </span>
         {t.projects.back}
       </Link>
-      <header className="mt-10 border-b border-rule pb-10">
+      <header className="mt-6 border-b border-rule pb-6">
         <PageHeading>{project.title}</PageHeading>
-        <p className="mt-6 max-w-[55ch] font-serif text-xl leading-relaxed text-muted">{project.summary}</p>
-        <div className="mt-8 flex flex-wrap items-end justify-between gap-6">
+        <p className="mt-3 text-lg text-muted">{project.summary}</p>
+        <div className="mt-5 flex flex-wrap gap-2.5">
+          <ProjectLinks t={t} repo={project.repo} demo={project.demo} />
+        </div>
+        <div className="mt-5">
           <StackList items={project.stack} label={t.projects.stack} />
-          {(project.repo || project.demo) && (
-            <ul className="flex gap-6 font-mono text-sm">
-              {project.repo && (
-                <li>
-                  <a href={project.repo} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-4">
-                    {t.projects.links.code}
-                  </a>
-                </li>
-              )}
-              {project.demo && (
-                <li>
-                  <a href={project.demo} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-4">
-                    {t.projects.links.demo}
-                  </a>
-                </li>
-              )}
-            </ul>
-          )}
         </div>
       </header>
+      {image && (
+        <Image
+          src={image}
+          alt={`${t.projects.screenshot} ${project.title}`}
+          sizes="(min-width: 896px) 848px, 100vw"
+          className="mt-6 h-auto w-full rounded-xl border border-rule"
+        />
+      )}
       <article className="mt-4">
         <Markdown>{project.body}</Markdown>
       </article>

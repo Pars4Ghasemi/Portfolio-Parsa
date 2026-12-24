@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Hanken_Grotesk, IBM_Plex_Mono, Newsreader } from "next/font/google";
+import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import { notFound } from "next/navigation";
 import { site } from "@/config/site";
 import { getDictionary } from "@/i18n/dictionaries";
@@ -9,9 +9,9 @@ import { Header } from "@/components/layout/Header";
 import { SkipLink } from "@/components/layout/SkipLink";
 import "../globals.css";
 
-const serif = Newsreader({ variable: "--font-newsreader", subsets: ["latin"], display: "swap" });
-const sans = Hanken_Grotesk({ variable: "--font-hanken", subsets: ["latin"], display: "swap" });
-const mono = IBM_Plex_Mono({ variable: "--font-plex-mono", subsets: ["latin"], weight: ["400", "500"], display: "swap" });
+const display = Space_Grotesk({ variable: "--font-space", subsets: ["latin"], display: "swap" });
+const sans = Inter({ variable: "--font-inter", subsets: ["latin"], display: "swap" });
+const mono = JetBrains_Mono({ variable: "--font-jetbrains", subsets: ["latin"], display: "swap" });
 
 export const dynamicParams = false;
 export const generateStaticParams = () => locales.map((lang) => ({ lang }));
@@ -32,7 +32,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   if (!isLocale(lang)) notFound();
   const t = getDictionary(lang);
   return (
-    <html lang={lang} className={`${serif.variable} ${sans.variable} ${mono.variable}`}>
+    <html lang={lang} className={`${display.variable} ${sans.variable} ${mono.variable}`}>
       <body>
         <SkipLink label={t.nav.skip} />
         <Header lang={lang} t={t} />

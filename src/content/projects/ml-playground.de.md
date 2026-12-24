@@ -3,6 +3,11 @@ title: ML Playground
 summary: Kleine, eigenständige ML-Projekte hinter einem Dashboard. Die Modelle werden als JSON exportiert, sodass Vorhersagen live im Browser laufen.
 date: 2026-12-10
 stack: [Python, scikit-learn, PyTorch, FastAPI, uv, GitHub Pages]
+problem: "Kleine Modelle lassen sich allein im Notebook schwer beurteilen."
+method: "Vergleich mit Baselines per Kreuzvalidierung, dann Export als JSON, sodass die Inferenz im Browser läuft und gegen scikit-learn getestet wird."
+result: "Iris: 93,3 % Testgenauigkeit (Baseline 33,3 %). Titanic: 82,2 % Genauigkeit in der Kreuzvalidierung (Baseline 61,7 %)."
+repo: https://github.com/Pars4Ghasemi/Ml-Playground
+demo: https://pars4ghasemi.github.io/Ml-Playground/
 ---
 
 ML Playground ist eine Sammlung kleiner ML/DL-Projekte, die sich eine reproduzierbare `uv`-Umgebung (Python 3.12) teilen. Jedes Projekt hat einen eigenen Ordner mit Code, Notebooks, Artefakten und gespiegelten Tests.

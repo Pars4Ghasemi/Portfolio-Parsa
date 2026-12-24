@@ -65,7 +65,7 @@ export default async function PostPage({ params }: PageProps<"/[lang]/blog/[slug
         <div className="mt-4">
           <PageHeading>{post.title}</PageHeading>
         </div>
-        <p className="mt-6 max-w-[55ch] font-serif text-xl leading-relaxed text-muted">{post.summary}</p>
+        <p className="mt-6 max-w-[55ch] font-display text-xl leading-relaxed text-muted">{post.summary}</p>
       </header>
       <article className="mt-4">
         <Markdown>{post.body}</Markdown>

@@ -14,13 +14,15 @@ const linkClass = "text-muted transition-colors hover:text-ink";
 export function Header({ lang, t }: Props) {
   const anchors = [
     { href: `/${lang}/#about`, label: t.nav.summary },
+    { href: `/${lang}/#foundations`, label: t.depth.heading },
     { href: `/${lang}/#projects`, label: t.nav.projects },
     { href: `/${lang}/#cv`, label: t.nav.cv },
+    { href: `/${lang}/#contact`, label: t.contact.heading },
   ];
   return (
-    <header className="border-b border-rule">
-      <div className="mx-auto flex max-w-5xl flex-wrap items-baseline justify-between gap-x-8 gap-y-3 px-6 py-5">
-        <Link href={`/${lang}/`} className="font-serif text-xl font-medium tracking-tight">
+    <header className="border-b border-rule bg-surface">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-baseline justify-between gap-x-8 gap-y-3 px-5 py-3 sm:px-6">
+        <Link href={`/${lang}/`} className="font-display text-lg font-semibold tracking-tight">
           {site.name}
         </Link>
         <nav aria-label={t.nav.primary} className="order-3 w-full text-sm sm:order-none sm:w-auto">

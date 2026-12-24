@@ -8,7 +8,7 @@ export function NotFoundView({ lang }: { lang: Locale }) {
   return (
     <PageShell>
       <p className="font-mono text-sm uppercase tracking-widest text-accent">404</p>
-      <h1 className="mt-4 font-serif text-5xl leading-tight">{t.title}</h1>
+      <h1 className="mt-4 font-display text-5xl leading-tight">{t.title}</h1>
       <p className="mt-4 text-muted">{t.body}</p>
       <Link href={`/${lang}/`} className="mt-8 inline-block font-mono text-sm text-accent underline underline-offset-4">
         {t.home}

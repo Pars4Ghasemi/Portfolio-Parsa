@@ -10,14 +10,43 @@ export const de: Dictionary = {
   lang: { label: "Sprache", en: "English", de: "Deutsch" },
   hero: {
     eyebrow: "AI- & Software-Engineer · Berlin",
-    headline: "Ich entwickle Software und trainiere Modelle, vom ersten Prototyp bis zu etwas, das Menschen nutzen.",
+    headline: "Machine Learning von der Mathematik aus, als Software, die genutzt wird.",
     intro:
-      "Masterstudent der Informatik an der TU Berlin mit Schwerpunkt Machine Learning, Deep Learning, NLP und Computer Vision. Zuvor: angewandte ML-Forschung an der University of Guilan und mehrere Jahre Produkt- und Frontend-Entwicklung für Bildungssoftware. Aktuell Werkstudent im Bereich Digital Operations; offen für Werkstudentenstellen in KI und Softwareentwicklung.",
+      "Ich studiere Informatik im Master an der TU Berlin mit Schwerpunkt Machine Learning, Deep Learning, NLP und Computer Vision. Mich interessiert, warum ein Modell funktioniert: die lineare Algebra dahinter, die Wahrscheinlichkeitsannahmen in der Loss-Funktion und das Verhalten des Optimierers. Danach baue ich es sauber, mit Baselines, getrennten Datensplits, Tests und einer Demo zum Ausprobieren.",
+    status: "Offen für Werkstudentenstellen in KI und Softwareentwicklung.",
     cta: "Projekte ansehen",
     portraitAlt: "Porträt von Parsa Ghasemi, lächelnd, in dunklem Mantel unter einer herbstlichen Eiche",
     contact: "Kontakt aufnehmen",
   },
-  links: { heading: "Links", github: "GitHub", linkedin: "LinkedIn", email: "E-Mail" },
+  links: { heading: "Links", github: "GitHub", linkedin: "LinkedIn", email: "E-Mail", copy: "E-Mail kopieren", copied: "Kopiert", failed: "Kopieren fehlgeschlagen" },
+  contact: { heading: "Kontakt", body: "Suchen Sie eine Werkstudentin oder einen Werkstudenten für KI oder Software? Schreiben Sie mir oder sehen Sie sich zuerst den Code an." },
+  depth: {
+    heading: "Grundlagen",
+    math: {
+      title: "Mathematik und Statistik",
+      items: [
+        { name: "Lineare Algebra", text: "SVD und PCA: Niedrigrang-Struktur, Projektionen und was Singulärwerte über Daten aussagen." },
+        { name: "Wahrscheinlichkeit und Inferenz", text: "Maximum-Likelihood- und MAP-Schätzung und die Loss-Funktion als Modellannahme verstehen." },
+        { name: "Optimierung", text: "Gradientenabstieg und seine Konvergenz: Glattheit, Konvexität und die Wahl der Schrittweite." },
+      ],
+    },
+    ml: {
+      title: "Machine Learning, Deep Learning und KI",
+      items: [
+        { name: "Deep Learning", text: "Backpropagation aus der Kettenregel hergeleitet; CNNs mit PyTorch trainiert und evaluiert." },
+        { name: "Generative Modelle", text: "DDPMs und ihre Variationsschranke, GANs und RAG, vorgestellt in Universitätsseminaren." },
+        { name: "Angewandtes ML", text: "Modelle mit scikit-learn und PyTorch, an Baselines gemessen; NLP und Computer Vision." },
+      ],
+    },
+    eng: {
+      title: "Engineering",
+      items: [
+        { name: "Interne Werkzeuge", text: "Ein SharePoint-System zur Musterverwaltung, heute unternehmensweit genutzt, inklusive Migration alter Excel-Daten." },
+        { name: "Produkte", text: "Ein React-Dashboard zur Kursverwaltung, von vier Einrichtungen erworben, und das Frontend einer Online-Lernplattform." },
+        { name: "Stack", text: "Python, SQL, FastAPI, Django, Node.js, React, PostgreSQL mit pgvector, Git und CI/CD." },
+      ],
+    },
+  },
   projects: {
     heading: "Projekte",
     all: "Alle Projekte",
@@ -25,6 +54,12 @@ export const de: Dictionary = {
     back: "Zurück zu den Projekten",
     stack: "Technologien",
     links: { code: "Quellcode", demo: "Live-Demo" },
+    details: "Details",
+    problem: "Problem",
+    method: "Methode",
+    result: "Ergebnis",
+    screenshot: "Screenshot von",
+    noImage: "In Arbeit",
   },
   cv: {
     heading: "Lebenslauf",

@@ -27,14 +27,14 @@ export default async function BlogPage({ params }: PageProps<"/[lang]/blog">) {
       {posts.length === 0 ? (
         <p className="mt-12 text-muted">{t.blog.empty}</p>
       ) : (
-        <ul className="mt-14 border-t border-rule">
+        <ul className="mt-8 border-t border-rule">
           {posts.map((p) => (
             <li key={p.slug} className="border-b border-rule">
               <Link href={`/${lang}/blog/${p.slug}/`} className="group block py-8">
                 <p className="font-mono text-xs uppercase tracking-widest text-muted">
                   <time dateTime={p.date}>{formatDate(p.date, lang)}</time> · {p.readingMinutes} {t.blog.readingTime}
                 </p>
-                <h2 className="mt-3 font-serif text-2xl leading-snug group-hover:text-accent sm:text-3xl">{p.title}</h2>
+                <h2 className="mt-3 font-display text-2xl leading-snug group-hover:text-accent sm:text-3xl">{p.title}</h2>
                 <p className="mt-2 max-w-[60ch] text-muted">{p.summary}</p>
               </Link>
             </li>

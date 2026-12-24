@@ -11,14 +11,14 @@ import ReactMarkdown, { type Components } from "react-markdown";
 const isExternal = (href: string) => /^(https?:)?\/\//.test(href);
 
 const components: Components = {
-  h2: (p) => <h2 className="mt-14 mb-4 font-serif text-3xl leading-tight tracking-tight text-ink" {...strip(p)} />,
-  h3: (p) => <h3 className="mt-10 mb-3 font-serif text-2xl leading-snug text-ink" {...strip(p)} />,
+  h2: (p) => <h2 className="mt-8 mb-3 font-display font-semibold text-2xl leading-tight tracking-tight text-ink" {...strip(p)} />,
+  h3: (p) => <h3 className="mt-6 mb-2 font-display font-semibold text-xl leading-snug text-ink" {...strip(p)} />,
   h4: (p) => <h4 className="mt-8 mb-2 font-mono text-sm uppercase tracking-wider text-muted" {...strip(p)} />,
-  p: (p) => <p className="my-5 max-w-[65ch]" {...strip(p)} />,
+  p: (p) => <p className="my-4 max-w-[65ch]" {...strip(p)} />,
   ul: (p) => <ul className="my-5 max-w-[65ch] list-disc space-y-2 pl-6 marker:text-accent" {...strip(p)} />,
   ol: (p) => <ol className="my-5 max-w-[65ch] list-decimal space-y-2 pl-6 marker:font-mono marker:text-accent" {...strip(p)} />,
   blockquote: (p) => (
-    <blockquote className="my-8 max-w-[65ch] border-l-2 border-accent pl-5 font-serif text-xl italic text-muted" {...strip(p)} />
+    <blockquote className="my-8 max-w-[65ch] border-l-2 border-accent pl-5 font-display text-xl italic text-muted" {...strip(p)} />
   ),
   hr: () => <hr className="my-12 border-0 border-t border-rule" />,
   strong: (p) => <strong className="font-semibold text-ink" {...strip(p)} />,

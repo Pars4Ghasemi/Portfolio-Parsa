@@ -18,10 +18,13 @@ export interface ProjectSummary {
   featured?: boolean;
   /** ISO date; used for ordering only. */
   date: string;
-}
-export interface Project extends ProjectSummary {
+  problem?: string;
+  method?: string;
+  result?: string;
   repo?: string;
   demo?: string;
+}
+export interface Project extends ProjectSummary {
   body: string;
 }
 export interface PostSummary {
@@ -117,6 +120,9 @@ const toProject = (r: Raw): Project => ({
   date: isoDate(r),
   stack: list(r, "stack", true),
   featured: bool(r, "featured"),
+  problem: str(r, "problem", false),
+  method: str(r, "method", false),
+  result: str(r, "result", false),
   repo: url(r, "repo"),
   demo: url(r, "demo"),
   body: r.body,
@@ -134,8 +140,7 @@ const toPost = (r: Raw): Post => ({
 export function getProjects(lang: Locale): ProjectSummary[] {
   return load("projects")[lang]
     .map(toProject)
-    .sort(newestFirst)
-    .map((p) => ({ slug: p.slug, title: p.title, summary: p.summary, stack: p.stack, featured: p.featured, date: p.date }));
+    .sort(newestFirst);
 }
 export function getProject(lang: Locale, slug: string): Project | undefined {
   const r = load("projects")[lang].find((x) => x.slug === slug);

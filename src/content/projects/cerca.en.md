@@ -3,6 +3,11 @@ title: Cerca — Neighbourhood Pet App
 summary: A city-based pet app demo with a lost-and-found map, community Q&A, daily lessons, pet services and a retrieval-grounded AI assistant.
 date: 2026-10-02
 stack: [Next.js, Tailwind CSS, shadcn/ui, MongoDB, Leaflet, OpenStreetMap, Vercel]
+problem: "Lost-pet reports, community advice and pet services usually live in separate places."
+method: "A Next.js and MongoDB app with a Leaflet map and an assistant grounded in a curated knowledge base, with emergency detection and an off-topic guard."
+result: "A live demo in which every visitor gets a private, self-expiring copy of the data."
+repo: https://github.com/Pars4Ghasemi/Cerca
+demo: https://cerca-parsa-6cfc.vercel.app
 ---
 
 Cerca is a demo of a neighbourhood pet ecosystem: one place for lost-and-found reports, community advice, learning and pet services.

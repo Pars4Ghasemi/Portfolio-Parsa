@@ -1,34 +1,38 @@
 @import "tailwindcss";
 
-/* Warm paper / ink palette, one accent. Light and dark follow the OS. */
+/* Cool paper / slate palette, one indigo accent. Light and dark follow the OS. */
 :root {
-  --paper: #f5f2ec;
-  --ink: #1b1a17;
-  --muted: #6b665c;
-  --rule: #ddd7ca;
-  --accent: #b4401c;
+  --paper: #f4f6fa;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #47536a;
+  --rule: #d8deea;
+  --accent: #3a45e0;
   color-scheme: light dark;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #14130f;
-    --ink: #ece8df;
-    --muted: #9b958a;
-    --rule: #2b2923;
-    --accent: #f08a5d;
+    --paper: #0c0f16;
+    --surface: #141925;
+    --ink: #e8ecf5;
+    --muted: #a3aec2;
+    --rule: #252d3d;
+    --accent: #929aff;
   }
 }
 
 @theme inline {
   --color-paper: var(--paper);
+  --color-surface: var(--surface);
   --color-ink: var(--ink);
   --color-muted: var(--muted);
   --color-rule: var(--rule);
   --color-accent: var(--accent);
-  --font-serif: var(--font-newsreader), ui-serif, Georgia, serif;
-  --font-sans: var(--font-hanken), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+  --font-display: var(--font-space), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+  --font-math: "STIX Two Text", "Cambria Math", ui-serif, Georgia, serif;
 }
 
 html {
@@ -40,8 +44,8 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--font-sans);
-  font-size: 1.0625rem;
-  line-height: 1.65;
+  font-size: 1rem;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }

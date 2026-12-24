@@ -3,6 +3,11 @@ title: Cerca — Haustier-App für die Nachbarschaft
 summary: Eine stadtbasierte Haustier-App als Demo mit Fundtier-Karte, Community-Fragen, täglichen Lektionen, Services und einem Assistenten auf Basis einer Wissensdatenbank.
 date: 2026-10-02
 stack: [Next.js, Tailwind CSS, shadcn/ui, MongoDB, Leaflet, OpenStreetMap, Vercel]
+problem: "Vermisstenmeldungen, Community-Rat und Haustierdienste liegen meist an getrennten Orten."
+method: "Eine App mit Next.js und MongoDB, Leaflet-Karte und einem Assistenten auf Basis einer kuratierten Wissensbasis, mit Notfallerkennung und Schutz vor themenfremden Fragen."
+result: "Eine Live-Demo, in der jede Person eine private, sich selbst löschende Kopie der Daten erhält."
+repo: https://github.com/Pars4Ghasemi/Cerca
+demo: https://cerca-parsa-6cfc.vercel.app
 ---
 
 Cerca ist die Demo eines Haustier-Ökosystems für die Nachbarschaft: ein Ort für Vermisst- und Fundmeldungen, Rat aus der Community, Lernen und Haustier-Services.

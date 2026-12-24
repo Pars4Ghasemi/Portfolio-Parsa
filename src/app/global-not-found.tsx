@@ -18,7 +18,7 @@ export default function GlobalNotFound() {
             const t = getDictionary(lang).notFound;
             return (
               <section key={lang} lang={lang} className="mt-8 border-t border-rule pt-6">
-                <h1 className="font-serif text-3xl leading-tight">{t.title}</h1>
+                <h1 className="font-display text-3xl leading-tight">{t.title}</h1>
                 <p className="mt-2 text-muted">{t.body}</p>
                 <a href={`${site.basePath}/${lang}/`} className="mt-4 inline-block font-mono text-sm text-accent underline underline-offset-4">
                   {t.home}

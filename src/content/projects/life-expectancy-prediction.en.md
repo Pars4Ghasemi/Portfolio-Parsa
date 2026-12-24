@@ -1,14 +1,16 @@
 ---
 title: Life Expectancy Prediction
-summary: A Python notebook project for predicting life expectancy from tabular data. Work in progress.
+summary: A tabular-ML project on predicting life expectancy. Just started.
 date: 2026-06-28
 stack: [Python, pandas, scikit-learn, matplotlib, kagglehub]
+problem: "Predict life expectancy from tabular data."
+method: "Planned with pandas and scikit-learn."
+result: "Work in progress: only the project setup is published so far."
+repo: https://github.com/Pars4Ghasemi/Life-expectancy-prediction
 ---
 
-A small tabular-ML project on predicting life expectancy, built with pandas and scikit-learn. The dataset is loaded through `kagglehub` and the analysis lives in a Jupyter notebook.
+A small tabular-ML project on predicting life expectancy. It is at an early stage: the repository holds the project setup, and the analysis, methods and results are still to come.
 
-This project is still in progress, and a full write-up with methods and results will follow.
-
-## Stack
+## Planned stack
 
 Python, pandas, NumPy, scikit-learn and matplotlib, managed with `uv`.
