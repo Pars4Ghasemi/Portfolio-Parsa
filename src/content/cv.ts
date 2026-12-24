@@ -39,7 +39,7 @@ export interface Language {
   level: L10n;
 }
 
-/** Source: Parsa_Ghasemi_Dogaheh_CV.pdf. Do not add claims that aren't in it. */
+/** Sources: Parsa_Ghasemi_Dogaheh_CV.pdf; teaching and supervisor roles from parsa-resume.pdf. Do not add claims that aren't in it. */
 export const cv = {
   title: {
     en: "Applied AI Engineer",
@@ -109,20 +109,28 @@ export const cv = {
       },
     },
     {
-      id: "classity",
-      role: { en: "Software Engineer", de: "Software Engineer" },
+      id: "nodet",
+      role: { en: "Programming Instructor and CS Supervisor", de: "Programmierlehrkraft und CS Supervisor" },
       org: "National Organization for Development of Exceptional Talents (NODET)",
       place: { en: "Iran", de: "Iran" },
       start: "2020-06",
       end: "2023-09",
       bullets: {
         en: [
-          "Owned the frontend of an online-learning platform (JavaScript, React, Bootstrap, MongoDB).",
-          "Launched during COVID-19; used by schools in the region's largest city. Platform was later acquired by a company.",
+          "Teaching and mentoring over 300 students, developing their technical and teamwork skills.",
+          "Providing in-depth analysis of data structures and logical problem-solving.",
+          "Organizing and managing programming education events, assigning real-world problems to students.",
+          "Leading 10 percent of selected talented students in the Olympiad in Informatics.",
+          "Analyzed and optimized over 100 projects, selecting the top 20 percent for city-level presentation, the top 10 percent for provincial level, and the best project for the national level.",
+          "Supervised the programming division, overseeing the awards and evaluating students' projects.",
         ],
         de: [
-          "Verantwortlich für das Frontend einer Online-Lernplattform (JavaScript, React, Bootstrap, MongoDB).",
-          "Während COVID-19 gestartet und von Schulen in der größten Stadt der Region genutzt. Die Plattform wurde später von einem Unternehmen übernommen.",
+          "Über 300 Schülerinnen und Schüler unterrichtet und betreut und ihre technischen und Teamfähigkeiten gefördert.",
+          "Datenstrukturen und logisches Problemlösen vertieft vermittelt.",
+          "Veranstaltungen zur Programmierausbildung organisiert und geleitet, mit Aufgaben aus der Praxis.",
+          "10 Prozent der ausgewählten talentierten Schülerinnen und Schüler in der Informatik-Olympiade angeleitet.",
+          "Über 100 Projekte analysiert und optimiert und die besten 20 Prozent für die Stadtebene, die besten 10 Prozent für die Provinzebene und das beste Projekt für die nationale Ebene ausgewählt.",
+          "Die Programmiersparte geleitet, die Preisvergabe beaufsichtigt und Schülerprojekte bewertet.",
         ],
       },
     },
