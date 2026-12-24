@@ -16,9 +16,9 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
   return (
     <>
       <Hero lang={lang} t={t} />
-      <Depth t={t} />
       <ProjectsTeaser lang={lang} t={t} projects={projects} />
       <CvSection lang={lang} t={t} />
+      <Depth t={t} />
       <Contact t={t} />
     </>
   );

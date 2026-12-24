@@ -14,9 +14,9 @@ const linkClass = "text-muted transition-colors hover:text-ink";
 export function Header({ lang, t }: Props) {
   const anchors = [
     { href: `/${lang}/#about`, label: t.nav.summary },
-    { href: `/${lang}/#foundations`, label: t.depth.heading },
     { href: `/${lang}/#projects`, label: t.nav.projects },
     { href: `/${lang}/#cv`, label: t.nav.cv },
+    { href: `/${lang}/#foundations`, label: t.depth.heading },
     { href: `/${lang}/#contact`, label: t.contact.heading },
   ];
   return (

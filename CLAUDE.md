@@ -31,7 +31,7 @@ There is no test runner yet. `npx serve out` (or similar) previews the export. F
 
 ## Content decisions
 
-- The page is one scrolling home page (Summary → Foundations → Projects → CV → Contact) plus per-project detail pages and a blog.
+- The page is one scrolling home page (Summary → Projects → CV → Foundations → Contact) plus per-project detail pages and a blog.
 - The CV is rendered as a **structured on-site section from a data file, never an embedded PDF**. The source PDF is provided by the owner and extracted into data.
 - Projects and posts are Markdown files with frontmatter, one per language (`src/content/projects/<slug>.<lang>.md`, same for `posts/`), read through `src/lib/content.ts`. Raw HTML is disallowed (`react-markdown`, no `rehype-raw`). A slug missing in one language fails the build by design. Keep content access behind that interface so Supabase can replace it in phase 2. The CV lives in `src/content/cv.ts`.
 - `next.config.ts` enables `experimental.globalNotFound` so `out/404.html` can be styled despite the two root layouts. Re-check it on Next upgrades.
